@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Autônomo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="/images/icon.png">
+
+  <!-- Fonte mais moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-gray-50 to-white text-gray-800">
+
+  <!-- Header -->
+  <header class="w-full bg-white/80 backdrop-blur border-b border-gray-100 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto p-4 flex items-center justify-between">
+      <h1 class="text-2xl font-semibold tracking-tight">App Autônomo</h1>
+      <img src="images/icon.png" alt="Logo do App Autônomo" class="h-12 w-auto" />
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-5xl mx-auto px-6 py-24 text-center">
+    <h2 class="text-3xl md:text-5xl font-semibold mb-6 leading-tight tracking-tight">
+      Controle total do seu trabalho em um só lugar!
+    </h2>
+
+    <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
+      O <strong>App Autônomo</strong> foi criado para quem trabalha por conta própria e precisa
+      organizar vendas, serviços, estoque e faturamento sem complicação.
+      Acompanhe tudo em tempo real — do primeiro agendamento/venda ao resultado financeiro do mês.
+    </p>
+
+    <div class="mt-12">
+      <a href="https://play.google.com/store/apps/details?id=com.imdeividsilva.autonomo" target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-3 bg-black text-white px-7 py-3.5 rounded-2xl shadow-md hover:shadow-xl hover:scale-[1.03] active:scale-[0.97] transition">
+        <span class="text-sm font-medium">Baixar no</span>
+        <span class="text-lg font-semibold">Google Play</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Seção de benefícios -->
+  <section class="max-w-4xl mx-auto px-6 pb-10 text-center">
+    <p class="text-gray-600 text-lg leading-relaxed">
+      Cadastre produtos ou serviços, registre vendas, agendamentos, acompanhe sua receita diária e mensal
+      e descubra exatamente <strong>o que mais gera lucro</strong> no seu negócio.
+      Tudo em uma interface simples, rápida e feita para autônomos.
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h3 class="text-2xl md:text-3xl font-semibold text-center mb-14 tracking-tight">
+      Tudo que você precisa para controlar seu trabalho
+    </h3>
+
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card -->
+      <div
+        class="relative bg-white rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-gray-200 group">
+        <div class="absolute top-0 left-6 w-20 h-6 bg-gray-100 rounded-b-xl border border-gray-200"></div>
+
+        <div class="p-6 pt-10">
+          <h4 class="text-xl font-semibold mb-3">Balanço financeiro completo</h4>
+          <p class="text-gray-600">
+            Visualize entradas, saídas e o resultado do seu negócio em um único painel claro e fácil de entender.
+          </p>
+        </div>
+
+        <div class="w-full aspect-[720/738] bg-gray-50 flex items-center justify-center">
+          <img src="images/balanco.png" alt="Print do balanço financeiro" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="relative bg-white rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-gray-200 group">
+        <div class="absolute top-0 left-6 w-20 h-6 bg-gray-100 rounded-b-xl border border-gray-200"></div>
+
+        <div class="p-6 pt-10">
+          <h4 class="text-xl font-semibold mb-3">Receita diária e mensal</h4>
+          <p class="text-gray-600">
+            Saiba exatamente quanto você está faturando por dia e acompanhe sua evolução.
+          </p>
+        </div>
+
+        <div class="w-full aspect-[720/731] bg-gray-50 flex items-center justify-center">
+          <img src="images/diaria.png" alt="Print da receita diária" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="relative bg-white rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-gray-200 group">
+        <div class="absolute top-0 left-6 w-20 h-6 bg-gray-100 rounded-b-xl border border-gray-200"></div>
+
+        <div class="p-6 pt-10">
+          <h4 class="text-xl font-semibold mb-3">Produtos e serviços que mais geram faturamento</h4>
+          <p class="text-gray-600">
+            Descubra quais itens geram mais receita para tomar decisões melhores.
+          </p>
+        </div>
+
+        <div class="w-full aspect-[720/731] bg-gray-50 flex items-center justify-center">
+          <img src="images/itens.png" alt="Print da receita por produto ou serviço"
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="relative bg-white rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-gray-200 group">
+        <div class="absolute top-0 left-6 w-20 h-6 bg-gray-100 rounded-b-xl border border-gray-200"></div>
+
+        <div class="p-6 pt-10">
+          <h4 class="text-xl font-semibold mb-3">Clientes que mais geram faturamento</h4>
+          <p class="text-gray-600">
+            Veja quais clientes mais contribuem para sua receita e fortaleça seus melhores relacionamentos.
+          </p>
+        </div>
+
+        <div class="w-full aspect-[720/782] bg-gray-50 flex items-center justify-center">
+          <img src="images/clientes.png" alt="Print da receita por clientes" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div
+        class="relative bg-white rounded-3xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-gray-200 group">
+        <div class="absolute top-0 left-6 w-20 h-6 bg-gray-100 rounded-b-xl border border-gray-200"></div>
+
+        <div class="p-6 pt-10">
+          <h4 class="text-xl font-semibold mb-3">Controle de quantidade vendida</h4>
+          <p class="text-gray-600">
+            Acompanhe quantos atendimentos ou vendas você realizou no mês com precisão total.
+          </p>
+        </div>
+
+        <div class="w-full aspect-[720/720] bg-gray-50 flex items-center justify-center">
+          <img src="images/quantidade.png" alt="Print da quantidade de serviços ou produtos"
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="text-center py-20 px-6">
+    <h3 class="text-2xl md:text-4xl font-semibold tracking-tight mb-6">
+      Comece a organizar seu negócio hoje mesmo
+    </h3>
+
+    <p class="text-gray-600 text-lg max-w-2xl mx-auto mb-10">
+      Tenha controle total das suas vendas, serviços e resultados em um único aplicativo simples e poderoso.
+    </p>
+
+    <a href="https://play.google.com/store/apps/details?id=com.imdeividsilva.autonomo" target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center gap-3 bg-black text-white px-8 py-4 rounded-2xl shadow-lg hover:shadow-2xl hover:scale-105 active:scale-95 transition text-lg font-semibold">
+      Baixar agora no Google Play
+    </a>
+  </section>
+
+  <!-- Badge oficial Google Play -->
+  <div class="w-full flex justify-center items-center mb-16">
+    <a href="https://play.google.com/store/apps/details?id=com.imdeividsilva.autonomo" target="_blank"
+      rel="noopener noreferrer" class="inline-block">
+      <img src="https://play.google.com/intl/pt-BR/badges/static/images/badges/pt-br_badge_web_generic.png"
+        alt="Disponível no Google Play" class="h-16 mx-auto hover:scale-105 active:scale-95 transition" />
+    </a>
+  </div>
+
+</body>
+
+</html>
